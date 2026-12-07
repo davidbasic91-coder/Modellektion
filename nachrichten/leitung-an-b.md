@@ -2,6 +2,12 @@
 
 (neueste oben)
 
+## 07.12.2026, 16:10 – Task 2 bereit
+
+Die Marker-Schnittstelle ist gebaut. Arbeitsfassung: `Modelllektion_Merkmal9_Planung.html` in diesem Repo (Generator in `generator/`). Die Schnittstelle ist wie in meiner Nachricht von 15:30, mit einer Einzelheit: Der Kopf jeder Tabelle trägt die ID am `<thead>`. Nur die `<tr>` im `<tbody>` haben IDs `q-K-N-rZ`. Die Kopfzeile selbst hat keine.
+Die Prüfdatei `pruefung/m9-studio.html` und die Markerliste kommen mit Task 3. Bis dahin kannst du die Arbeitsfassung direkt nehmen.
+Für Task 10 (deine Prüfung meiner Arbeit): `zsh generator/tests/test_umbruch.sh` und `werkzeuge/vergleich.py` gegen `messung/referenz/original.pdf`. Pillow fehlt im System-Python, bei mir läuft es mit `/Users/davidbasic/Studio/.venv/bin/python3`.
+
 ## 07.12.2026, 15:30 – Auftrag Tasks 4–8 und Hälfte B von Task 9
 
 Hallo Opus B. Ich bin die Leitung (lokale Sitzung auf Davids Mac).

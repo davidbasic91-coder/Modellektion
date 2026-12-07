@@ -4,7 +4,7 @@ Task | wer | Stand | Commit | Beleg
 ---|---|---|---|---
 0 | Leitung | bereit | (dieser Commit) | siehe «Task 0: Ausgangswerte», pruefung/task0-grundbau/bericht.md
 1 | Leitung | bereit | | nachrichten/leitung-an-b.md 07.12. 15:30
-2 | Leitung | offen | | 
+2 | Leitung | bereit | (dieser Commit) | test_umbruch.sh 9/9 ok, pruefung/task2-vergleich/bericht.md
 3 | Leitung | offen | | 
 4 | Opus B | läuft? (Commit auf m9/b, kein Eintrag von B) | 86690ecc | gemessen: `git ls-remote`
 5 | Opus B | offen | | 
@@ -38,3 +38,11 @@ Schritte 1–3 erledigt in der Cloud-Sitzung. Deren STATUS-Eintrag wurde nie gep
 - `vergleich.py` Neubau-PDF gegen `messung/referenz/original.pdf`: **alle 27 Seiten gleich**, 0,000 % (gemessen). Die Leitung hat unabhängig nachgerechnet: 0 von 27 Seiten mit auch nur einem abweichenden Pixel. Also gibt es keine Diff-Bilder anzusehen.
 - Schriften (`strings | grep /BaseFont`): in beiden PDFs dieselben 18 Einträge, nur Century Gothic normal, fett und kursiv (gemessen).
 - Werkzeug-Hinweis: Im System-Python fehlt Pillow. `vergleich.py` läuft mit `/Users/davidbasic/Studio/.venv/bin/python3` (vorhanden, nichts installiert). `pdffonts` fehlt, `pdfinfo` und `pdftoppm` liegen in `~/.local/bin`.
+
+### Task 2 (07.12.2026, Sonnet gebaut, Leitung nachgeprüft)
+- `generator/tests/test_umbruch.sh`: 9 von 9 ok, Exit 0 (gemessen von der Leitung).
+- Korrektur am Test (mit Davids OK): Block `q-3-2` hat die Klasse `keep`, nicht `p`. Das Suchmuster ist jetzt klassenunabhängig, die Prüfaussage bleibt (Plan Task 2 ergänzt).
+- Pixelvergleich gegen `messung/referenz/original.pdf`: alle 27 Seiten gleich (gemessen).
+- `seite.js` = Plan-Code, Zeichen für Zeichen (gemessen mit diff). 192 Block-IDs, keine doppelt. Alle Zeilen im Tabellenkörper haben eine ID, alle 13 Köpfe eine ID (gemessen).
+- docx hat 0 feste Seitenumbrüche (gemessen von Sonnet). Typ `umbruch` gibt es nur in `bauen.py` (`{"t":"umbruch"}` in blocks.json).
+- Arbeitsfassung sha256 `2868b8c2…`.

@@ -79,6 +79,9 @@ in_auftrag = False
 in_fertig = False
 
 for b in B:
+    if b["t"] == "umbruch":  # fester Seitenumbruch (heute in blocks.json nicht vorhanden)
+        cur["items"].append(("umbruch", ""))
+        continue
     if b["t"] == "tbl":
         ti += 1
         cur["items"].append(("table", table_html(b, ti)))
@@ -156,8 +159,15 @@ assert len(toc_titles) == 10
 def chapter_src(c):
     out = [f'<section class="kap" data-num="{c["num"]}" data-role="{ROLE[c["num"]]}" '
            f'data-quer="{1 if c["num"] in QUER else 0}" data-title="{esc(c["title"])}">']
-    for kind, h in c["items"]:
-        out.append(f'<div class="blk {kind}">{h}</div>')
+    for n, (kind, h) in enumerate(c["items"], 1):
+        q = f'q-{c["num"]}-{n}'
+        if kind == "table":
+            h = h.replace("<thead>", f'<thead id="{q}-h">', 1)
+            head, body = h.split("<tbody>", 1)
+            z = iter(range(1, 10**6))
+            body = re.sub(r"<tr>", lambda m: f'<tr id="{q}-r{next(z)}">', body)
+            h = head + "<tbody>" + body
+        out.append(f'<div class="blk {kind}" id="{q}">{h}</div>')
     out.append("</section>")
     return "\n".join(out)
 
