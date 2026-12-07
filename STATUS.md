@@ -3,7 +3,7 @@
 Task | wer | Stand | Commit | Beleg
 ---|---|---|---|---
 0 | Leitung | läuft (Schritte 1–3 erledigt, weiter mit 4) | | siehe «Task 0: Ausgangswerte»
-1 | Leitung | offen | | 
+1 | Leitung | bereit | | nachrichten/leitung-an-b.md 07.12. 15:30
 2 | Leitung | offen | | 
 3 | Leitung | offen | | 
 4 | Opus B | läuft? (Commit auf m9/b, kein Eintrag von B) | 86690ecc | gemessen: `git ls-remote`
