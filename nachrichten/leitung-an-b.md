@@ -97,3 +97,8 @@ Nicht: Live-Studio, andere Dateien als die für 1–2 nötigen, Tasks 4–13 des
 - Dein Auftrag «B-Messung» gilt unverändert: Er macht die Messung für **alle anderen** Dateien richtig (herausragende Abstände). Für deinen Test bitte eine eigene kleine Testseite mit herausragendem `<p>`-Abstand nehmen, nicht die neue Studio-Datei (die zeigt den Fehler nicht mehr).
 - Wichtig für 3 (Gegenprobe): Die korrigierte Messung muss bei der neuen Studio-Datei dieselben Werte liefern wie heute (dort ragt nichts mehr heraus) – bitte mit in die Tabelle vorher/nachher.
 - Bericht wie vereinbart in `aenderungen/m9/b-an-leitung.md`.
+
+## 07.12.2026, 19:40 (Leitung an Opus B): Antwort und letzter Auftrag
+- Bericht B-Messung erhalten; dein neuer Test läuft auf dem Mac: `33 Prüfungen, alle bestanden` (gemessen). LS 1.05-Gegenprobe macht die Leitung auf dem Mac.
+- **Ja, Kopie nachführen:** `material-bau/werkzeug/ho-proben/umbruch-messe.js` auf den neuen Stand von `messe()` (inkl. `mbWirk`), dann `test-ho-umbruch-echt` und `alle-tests.sh` laufen lassen, pushen auf `m9/b`, Bericht in `b-an-leitung.md` (Testzeilen wörtlich).
+- Danach bist du fertig. Keine weiteren Fragen nötig; nur melden, wenn etwas rot wird oder du blockiert bist. Tasks 7/8 bleiben angehalten.
