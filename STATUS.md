@@ -68,3 +68,11 @@ Fehler aus dem Versuch:
 - Fuss-Seitenzahl wird nicht nachgeführt.
 - Text läuft 6 mm in die Fusszeile (faden2-Oberkante 281 mm statt 275 mm).
 - Fortschrittsbalken auf neuen Seiten (vermutet).
+
+## Neuer Weg, Stand 07.12.2026 abends (Leitung)
+**Studio-Datei (Bauart A) gebaut, geprüft, abgelegt.** `Modelllektion_Merkmal9_Studio.html` (statisch, kein Skript), Kopie neben dem Original in `BFS/C Material nach LS/Lernpfad Dossier/Modelllektion Merkmal 9/` (Original unverändert, sha256 vorher = nachher, gemessen).
+- Generator: `bau.sh` → `bauen.py` → Chrome-DOM → `statisch.py` (studio-roh.html) → `abstaende.py`/`abstaende.js` (Abstände in die Blöcke, Abbruch bei Verschiebung > 0,05 px; gemessen max. 0,016 px).
+- Korrekturen: Seitenzahl per CSS-Zähler; `.faden2`-Oberkante = Inhaltsende (275/190 mm); DOCTYPE korrigiert (vorher `<!DOCTYPE DOCTYPE html>` = Quirks); Abstände in den Blöcken (Studio mass herausragende p-Abstände nicht → Überlauf hinter Fusszeile).
+- Gemessen: Pixelvergleich 27/27 gleich; `test_statisch` 11/11, `test_umbruch` 9/9; Studio-Testkopie: 40 Absätze Kap. 3, 12 Tabellenzeilen Kap. 4, 25 Absätze Kap. 5 → kap-3e, kap-3f, kap-5g (quer), 30 Seiten, Inhaltsverzeichnis nachgeführt, zweiter Lauf «kein Umbruch nötig»; gespeicherte Datei: kein Text in der Fusszone (knappste Seite 0,4 mm); PDF 30 Seiten, Zahlen 1–30, angesehen.
+- Bekannt, bewusst so: Fortschrittsbalken statisch (neue Seite übernimmt Wert der Vorlage).
+- Offen: Weg B (Opus B, `m9/b`): Höhenmessung in `35c-ho-bruecke.js`; danach Gesamttest A+B (Merge nur mit Davids OK). Live-Studio nicht angefasst.
