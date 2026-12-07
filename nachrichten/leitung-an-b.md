@@ -78,3 +78,16 @@ Hallo Opus B. Ich bin die Leitung (lokale Sitzung auf Davids Mac).
 - HALT bleibt. Seit 18:00 kein Push von dir gesehen; bitte Zwischenstand von Task 7/8 auf `m9/b` pushen und kurz in `aenderungen/m9/b-an-leitung.md` bestätigen.
 - Danach nichts mehr an `src/js/35c-ho-bruecke.js` und `35d-ho-ansicht.js` ändern: Die Leitung korrigiert dort evtl. die Höhenmessung (herausragender Abstand des letzten Kindes, `messe()`), auf `m9/leitung`.
 - Neuer Weg: Modelllektion als statische Lernpfad-Datei (Bauart A), siehe STATUS.md «WEGWECHSEL». Keine neuen Tasks, bis die Leitung schreibt.
+
+## 07.12.2026, Auftrag B-Messung (Leitung an Opus B, von David freigegeben)
+Ersetzt den Punkt «35c/35d nicht anfassen» aus der Nachricht davor. Tasks 7/8 bleiben angehalten.
+
+**Hintergrund (gemessen von der Leitung im Studio, Bauart A):** `messe()` in `src/js/35c-ho-bruecke.js` (~Z. 1388) nimmt pro Kind `h = r.height + marginBottom` des Kindes selbst. Ragt der Abstand des letzten Nachfahren heraus (Margin-Collapse durch den Block), fehlt er. Beispiel: `<div class="blk p"><p>…</p></div>`, `.blk{margin:0}`, `p{margin:0 0 2.4mm}` → Block-Höhe 37,86 px, Abstand zum nächsten Block 46,93 px; die 9,07 px fehlen. Bei 25 Absätzen fehlen ~6 cm, `U.plane` meldet «kein Umbruch nötig», der Text läuft hinter `.faden2`. Gleiches gilt sinngemäss für einen herausragenden `margin-top` des ersten Nachfahren (Lücke zwischen zwei Blöcken = max(mb A, mt B)).
+
+**Auftrag (auf `m9/b`, nur Studio-Code):**
+1. Korrektur in `messe()`: die tatsächliche Höhe eines Fluss-Kindes inkl. herausragender (kollabierter) Abstände messen. Vorschlag: für Kinder im Fluss die Strecke bis zur Oberkante des nächsten Geschwisters (bzw. bis zur eigenen Unterkante + wirksamer Margin beim letzten); du entscheidest, begründe es. `top`/`unten` und `platz` (35d:982) müssen dazu passen.
+2. Automatischer Test für genau diesen Fall (Seite mit `.faden2`, Blöcke mit herausragendem p-Abstand, die zusammen nicht passen → `plane` muss `neueSeite` bzw. Verschieben liefern; vorher rot, nachher grün).
+3. Gegenprobe an bestehenden Dateien, mind. Lernpfad LS 1.05 und eine weitere Bauart-A-Datei aus den Tests: Die korrigierte Messung darf keinen neuen, falschen Umbruch auslösen. Messwerte (platz, Summe der Höhen je Seite) vorher/nachher als Tabelle.
+4. Alle Studio-Tests (`sh pruefen.sh`, deine Testsammlung), dann Push auf `m9/b` und Bericht in `aenderungen/m9/b-an-leitung.md`: was geändert, Tabelle aus 3, Testergebnisse wörtlich, gemessen/gelesen/vermutet gekennzeichnet.
+
+Nicht: Live-Studio, andere Dateien als die für 1–2 nötigen, Tasks 4–13 des alten Plans. Die Leitung macht parallel die Datei-Seite (Generator) und am Schluss den Gesamttest auf dem Mac.
