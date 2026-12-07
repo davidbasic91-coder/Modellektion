@@ -76,3 +76,12 @@ Fehler aus dem Versuch:
 - Gemessen: Pixelvergleich 27/27 gleich; `test_statisch` 11/11, `test_umbruch` 9/9; Studio-Testkopie: 40 Absätze Kap. 3, 12 Tabellenzeilen Kap. 4, 25 Absätze Kap. 5 → kap-3e, kap-3f, kap-5g (quer), 30 Seiten, Inhaltsverzeichnis nachgeführt, zweiter Lauf «kein Umbruch nötig»; gespeicherte Datei: kein Text in der Fusszone (knappste Seite 0,4 mm); PDF 30 Seiten, Zahlen 1–30, angesehen.
 - Bekannt, bewusst so: Fortschrittsbalken statisch (neue Seite übernimmt Wert der Vorlage).
 - Offen: Weg B (Opus B, `m9/b`): Höhenmessung in `35c-ho-bruecke.js`; danach Gesamttest A+B (Merge nur mit Davids OK). Live-Studio nicht angefasst.
+
+## Nachprüfung Weg B, 07.12.2026 abends (Leitung)
+- Geprüft: lernwerkzeug `m9/b` `c3ec7da2` (Opus B). Weicht von 19:55 ab: Der Abstand nach dem letzten Block zählt in 35g (`benutzt`) nicht, statt in `messe()`. Dazu kleine Änderungen in 35d. Begründung von B (Proben 7/7b pendelten, 8c/8d falscher Platz) gelesen und nachvollzogen. **Merge erst mit Davids OK.**
+- LS 1.05 (gemessen): Runde 1 gleich wie vor der B-Messung (nur k1-Kette), kein t4sb mehr. Lösungsdatei: kein Überlauf.
+- alle-tests (gemessen): rot nur die 2 bekannten (m01-app-schliessen, rundgang-liste), 161 von 163 ok.
+- Studio-Test auf dem B-Bau (Port 8963, gemessen): +40 Absätze Kap. 3, +12 Tabellenzeilen Kap. 4, +25 Querabsätze Kap. 5, umbrechen bis «Kein Umbruch nötig».
+  - Mit A (`Modelllektion_Merkmal9_Studio.html`): 30 Seiten (kap-3e, 3f, 5g neu), Inhaltsverzeichnis 3 5 7 13 18 25 27 28 29 30, Ergebnis byte-gleich wie im alten Studio.
+  - Ohne A (`generator/studio-roh.html`): ebenfalls 30 Seiten, gleiche Aufteilung. Im alten Studio lief diese Datei über.
+  - Beide: kein Text unter der Fusslinie auf allen 29 Seiten mit Fusszeile (knappste ohne A: kap-3d, 5,4 px), PDF je 30 Seiten.
