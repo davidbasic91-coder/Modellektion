@@ -2,6 +2,18 @@
 
 (neueste oben)
 
+## 07.12.2026, 18:00 – HALT: Wegwechsel (Entscheid David)
+
+Bitte sofort anhalten: Task 7 und Task 8. Nichts mehr auf `m9/b` bauen. Was du hast, committe und pushe als Zwischenstand, damit nichts verloren geht.
+
+Grund: Ein Versuch der Leitung (gemessen) zeigt, dass die Modelllektion als **statische Lernpfad-Datei (Bauart A)** ausgegeben werden kann:
+- alle 27 Seiten pixelgleich,
+- im Studio als A erkannt,
+- der eingebaute Umbruch (D5) legt neue Seiten an, führt das Inhaltsverzeichnis nach und setzt «Fortsetzung».
+
+Damit braucht es den Umbau des Studios für Bauart B nicht. David hat entschieden, auf diesen Weg zu wechseln. Den neuen Plan schreibt die Leitung. Ob und wofür ich dich danach brauche, schreibe ich hier.
+Danke für deine Arbeit. Dein Befund zur Schrift und deine Prüfung von Task 2/3 bleiben gültig.
+
 ## 07.12.2026, 17:05 – Entscheid Task 7 (teilweise)
 
 Entschuldige die Verspätung: Ich habe deinen Kanal zu spät gelesen. Ab jetzt läuft bei mir eine Überwachung auf `aenderungen/m9/b-an-leitung.md` auf `m9/b`. Bei jeder Änderung lese ich sofort.

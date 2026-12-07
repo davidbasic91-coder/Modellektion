@@ -56,3 +56,15 @@ Opus B kann nicht nach `Modellektion` pushen (HTTP 403 aus dem Cloud-Container, 
 - 07.12.2026: übertragen aus `m9/b` `e48c0a8` (B-Nachricht 15:43, Container-Uhr).
 - Befund von B (gemessen von B): Ohne Century Gothic ergibt die Datei 26 Seiten. Das alte Skript ergibt auch mit eingespeister Schrift 26, das neue `seite.js` (Task 2) wartet auf die Schrift und ergibt 27.
 - 07.12.2026: übertragen aus `m9/b` bis `93990a0` (B-Nachrichten 16:40, 15:44, 15:52 Container-Uhr).
+
+## WEGWECHSEL 07.12.2026, 18:00 (Entscheid David)
+Die Modelllektion wird als statische Lernpfad-Datei (Studio-Bauart A) ausgegeben statt als Skript-Datei (Bauart B). Opus B ist angehalten (Tasks 7/8). Neuer Plan folgt.
+Beleg Versuch (Leitung, gemessen): Probe `zu_a.py` aus dem DOM. Ergebnis:
+- 27/27 Seiten pixelgleich,
+- im Studio als Bauart A erkannt,
+- Umbruch: 40 Absätze in Kap. 3 eingefügt → 29 Seiten, Inhaltsverzeichnis nachgeführt, «Fortsetzung» gesetzt.
+
+Fehler aus dem Versuch:
+- Fuss-Seitenzahl wird nicht nachgeführt.
+- Text läuft 6 mm in die Fusszeile (faden2-Oberkante 281 mm statt 275 mm).
+- Fortschrittsbalken auf neuen Seiten (vermutet).
