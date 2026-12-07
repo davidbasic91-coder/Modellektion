@@ -1,0 +1,1 @@
+Gebaute index.html der Live-Fassung des Studios (Version 1796570727-88e5), sha256 d7cd5b119d29b3cc508cc012378bf43610c18a932efa28b17be6d54478217a5e, Quelle Commit b73cb54b im Repo lernwerkzeug (Zweig claude-studio). Gesichert am 07.12.2026, weil sie sonst nur in einem temporären Ordner lag.
