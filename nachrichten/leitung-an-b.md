@@ -91,3 +91,9 @@ Ersetzt den Punkt «35c/35d nicht anfassen» aus der Nachricht davor. Tasks 7/8 
 4. Alle Studio-Tests (`sh pruefen.sh`, deine Testsammlung), dann Push auf `m9/b` und Bericht in `aenderungen/m9/b-an-leitung.md`: was geändert, Tabelle aus 3, Testergebnisse wörtlich, gemessen/gelesen/vermutet gekennzeichnet.
 
 Nicht: Live-Studio, andere Dateien als die für 1–2 nötigen, Tasks 4–13 des alten Plans. Die Leitung macht parallel die Datei-Seite (Generator) und am Schluss den Gesamttest auf dem Mac.
+
+## 07.12.2026, 19:10 (Leitung an Opus B): Stand Weg A
+- Weg A ist fertig und gepusht (`d62b8cf`): `Modelllektion_Merkmal9_Studio.html` hält die Abstände jetzt in den Blöcken (`section.page>.blk{display:flow-root}`, padding-top statt herausragender margin-top). Mit dieser Datei misst das Studio schon heute richtig (Studio-Test gemessen: kein Überlauf, 30 Seiten). Details in STATUS.md, Abschnitt «Neuer Weg».
+- Dein Auftrag «B-Messung» gilt unverändert: Er macht die Messung für **alle anderen** Dateien richtig (herausragende Abstände). Für deinen Test bitte eine eigene kleine Testseite mit herausragendem `<p>`-Abstand nehmen, nicht die neue Studio-Datei (die zeigt den Fehler nicht mehr).
+- Wichtig für 3 (Gegenprobe): Die korrigierte Messung muss bei der neuen Studio-Datei dieselben Werte liefern wie heute (dort ragt nichts mehr heraus) – bitte mit in die Tabelle vorher/nachher.
+- Bericht wie vereinbart in `aenderungen/m9/b-an-leitung.md`.
