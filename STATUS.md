@@ -2,7 +2,7 @@
 
 Task | wer | Stand | Commit | Beleg
 ---|---|---|---|---
-0 | Leitung | läuft (Schritte 1–3 erledigt, weiter mit 4) | | siehe «Task 0: Ausgangswerte»
+0 | Leitung | bereit | (dieser Commit) | siehe «Task 0: Ausgangswerte», pruefung/task0-grundbau/bericht.md
 1 | Leitung | bereit | | nachrichten/leitung-an-b.md 07.12. 15:30
 2 | Leitung | offen | | 
 3 | Leitung | offen | | 
@@ -30,3 +30,11 @@ Schritte 1–3 erledigt in der Cloud-Sitzung. Deren STATUS-Eintrag wurde nie gep
   - Rundgang-Liste veraltet
   Diese 2 Reihen sind der **Ausgangswert**. Rot zählt erst, wenn mehr oder andere Reihen fehlschlagen.
 - Lokaler Befund (gemessen): Eine kaputte Ref-Datei `.git/refs/remotes/origin/claude-studio 2` (Duplikat, zeigte auf ein fehlendes Objekt) hat `git fetch` blockiert. Sie ist mit Davids OK in den Scratchpad verschoben, nicht gelöscht.
+
+### Task 0 Schritte 4–5 (07.12.2026, Haiku ausgeführt, Leitung nachgeprüft)
+- Generator nach `generator/` kopiert (ohne png, __pycache__, dom.html, err.txt, sheet*.png, band-12.png), dazu `quelle/Modelllektion_Merkmal9_Planung_v2.docx`. Im Original-Ordner nichts verändert (gemessen: Änderungszeiten).
+- `python3.11 -I bauen.py` → `ok 10 chapters 13 tables` (gemessen). Arbeitsfassung `Modelllektion_Merkmal9_Planung.html`, sha256 `d93eba2a…`.
+- Chrome headless: `body data-pages="27" data-over="0" data-done="1"` (gemessen).
+- `vergleich.py` Neubau-PDF gegen `messung/referenz/original.pdf`: **alle 27 Seiten gleich**, 0,000 % (gemessen). Die Leitung hat unabhängig nachgerechnet: 0 von 27 Seiten mit auch nur einem abweichenden Pixel. Also gibt es keine Diff-Bilder anzusehen.
+- Schriften (`strings | grep /BaseFont`): in beiden PDFs dieselben 18 Einträge, nur Century Gothic normal, fett und kursiv (gemessen).
+- Werkzeug-Hinweis: Im System-Python fehlt Pillow. `vergleich.py` läuft mit `/Users/davidbasic/Studio/.venv/bin/python3` (vorhanden, nichts installiert). `pdffonts` fehlt, `pdfinfo` und `pdftoppm` liegen in `~/.local/bin`.
