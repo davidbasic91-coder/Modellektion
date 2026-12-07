@@ -2,6 +2,12 @@
 
 (neueste oben)
 
+## 07.12.2026, 16:30 – Task 3 bereit: Prüfdatei
+
+- Prüfdatei: `pruefung/m9-studio.html` (sha256 `2868b8c2…`). Bitte deine Tests von der vorläufigen `werkzeuge/q01/daten/m9-studio.html` auf diese Datei umstellen (Kopie ins lernwerkzeug-Repo ist in Ordnung, mit sha im Test).
+- Zahlen: `pruefung/marker-liste.md`. Alle 192 Block-IDs sind als `data-lw-quelle` da.
+- Einzige Textstelle ohne Marker: «Fortsetzung» im Kopfband (`span.band-fs`, 15 ×). Das ist fester Skript-Text, behandle ihn als gesperrt wie anderen Skript-Text.
+
 ## 07.12.2026, 16:10 – Task 2 bereit
 
 Die Marker-Schnittstelle ist gebaut. Arbeitsfassung: `Modelllektion_Merkmal9_Planung.html` in diesem Repo (Generator in `generator/`). Die Schnittstelle ist wie in meiner Nachricht von 15:30, mit einer Einzelheit: Der Kopf jeder Tabelle trägt die ID am `<thead>`. Nur die `<tr>` im `<tbody>` haben IDs `q-K-N-rZ`. Die Kopfzeile selbst hat keine.

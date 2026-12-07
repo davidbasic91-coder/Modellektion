@@ -5,7 +5,7 @@ Task | wer | Stand | Commit | Beleg
 0 | Leitung | bereit | (dieser Commit) | siehe «Task 0: Ausgangswerte», pruefung/task0-grundbau/bericht.md
 1 | Leitung | bereit | | nachrichten/leitung-an-b.md 07.12. 15:30
 2 | Leitung | bereit | (dieser Commit) | test_umbruch.sh 9/9 ok, pruefung/task2-vergleich/bericht.md
-3 | Leitung | offen | | 
+3 | Leitung | bereit | (dieser Commit) | pruefung/marker-liste.md, pruefung/m9-studio.html
 4 | Opus B | läuft? (Commit auf m9/b, kein Eintrag von B) | 86690ecc | gemessen: `git ls-remote`
 5 | Opus B | offen | | 
 6 | Opus B | offen | | 
@@ -46,3 +46,7 @@ Schritte 1–3 erledigt in der Cloud-Sitzung. Deren STATUS-Eintrag wurde nie gep
 - `seite.js` = Plan-Code, Zeichen für Zeichen (gemessen mit diff). 192 Block-IDs, keine doppelt. Alle Zeilen im Tabellenkörper haben eine ID, alle 13 Köpfe eine ID (gemessen).
 - docx hat 0 feste Seitenumbrüche (gemessen von Sonnet). Typ `umbruch` gibt es nur in `bauen.py` (`{"t":"umbruch"}` in blocks.json).
 - Arbeitsfassung sha256 `2868b8c2…`.
+
+### Task 3 (07.12.2026, Haiku gezählt, Leitung nachgeprüft)
+- `pruefung/m9-studio.html` = Arbeitsfassung (sha256 `2868b8c2…`).
+- 25 erzeugte Seiten + Deckblatt + Inhaltsverzeichnis = 27. 294 × `data-lw-quelle`, 25 × `data-lw-quelle-attr`, 112 × `data-lw-berechnet`. 0 ungemarkerte Textstellen ausser 15 × «Fortsetzung» (`span.band-fs`, fester Skript-Text). Alle 192 Block-IDs kommen als Marker vor (gemessen, Leitung nachgezählt).
