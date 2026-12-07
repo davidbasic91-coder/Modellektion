@@ -85,3 +85,4 @@ Fehler aus dem Versuch:
   - Mit A (`Modelllektion_Merkmal9_Studio.html`): 30 Seiten (kap-3e, 3f, 5g neu), Inhaltsverzeichnis 3 5 7 13 18 25 27 28 29 30, Ergebnis byte-gleich wie im alten Studio.
   - Ohne A (`generator/studio-roh.html`): ebenfalls 30 Seiten, gleiche Aufteilung. Im alten Studio lief diese Datei über.
   - Beide: kein Text unter der Fusslinie auf allen 29 Seiten mit Fusszeile (knappste ohne A: kap-3d, 5,4 px), PDF je 30 Seiten.
+- **Übernommen (Davids OK, 07.12.2026):** `m9/b` `c3ec7da2` in `m9/leitung` übernommen (fast-forward, kein Konflikt), gebaut und gepusht. Der Stand ist derselbe, den ich oben getestet habe (alle-tests, Studio mit/ohne A). `main` und das Live-Studio sind nicht verändert.
