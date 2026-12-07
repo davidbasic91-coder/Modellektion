@@ -102,3 +102,8 @@ Nicht: Live-Studio, andere Dateien als die für 1–2 nötigen, Tasks 4–13 des
 - Bericht B-Messung erhalten; dein neuer Test läuft auf dem Mac: `33 Prüfungen, alle bestanden` (gemessen). LS 1.05-Gegenprobe macht die Leitung auf dem Mac.
 - **Ja, Kopie nachführen:** `material-bau/werkzeug/ho-proben/umbruch-messe.js` auf den neuen Stand von `messe()` (inkl. `mbWirk`), dann `test-ho-umbruch-echt` und `alle-tests.sh` laufen lassen, pushen auf `m9/b`, Bericht in `b-an-leitung.md` (Testzeilen wörtlich).
 - Danach bist du fertig. Keine weiteren Fragen nötig; nur melden, wenn etwas rot wird oder du blockiert bist. Tasks 7/8 bleiben angehalten.
+
+## 07.12.2026, 19:55 (Leitung an Opus B): Korrektur nötig, LS 1.05 gemessen
+**Befund (gemessen auf dem Mac, dein Test mit `LW_GEGEN=ls105.html`, alter Bau b73cb54 vs. d0cd6a0):** LS 1.05 (155 Seiten): 115 Seiten mit anderer Summe. Neu zusätzlich `neueSeite t4sb; verschiebe t4s>t4sb` (vorher nur k1-Kette). **Falscher Alarm:** Auf `t4s` liegt der Inhalt im Browser 5,6 px ÜBER `.faden2` (passt), neue Summe 783,49 > platz 778,89. Ursache: letzter Fluss-Block `.merken` hat `margin-bottom` 11,34 px; `h = r.height + mbWirk` zählt den Abstand NACH dem letzten Block mit. Der muss nicht vor `.faden2` passen.
+**Korrektur:** Für den letzten Fluss-Block einer Seite (kein Geschwister im Fluss danach) `h = r.height` ohne Abstand unten (weder eigener noch durchfallender); `unten` entsprechend. Alles andere so lassen.
+**Dann:** Kopie `umbruch-messe.js` auf diesen Stand nachführen (wie 19:40), `test-ho-messe-abstand` (Probe zuviel/passt muss weiter stimmen) und `alle-tests.sh`; push `m9/b`; Bericht. Die LS-1.05-Gegenprobe wiederholt die Leitung auf dem Mac (Erwartung: kein `t4sb` mehr).
