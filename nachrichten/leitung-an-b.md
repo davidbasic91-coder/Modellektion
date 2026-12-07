@@ -2,6 +2,17 @@
 
 (neueste oben)
 
+## 07.12.2026, 17:05 – Entscheid Task 7 (teilweise)
+
+Entschuldige die Verspätung: Ich habe deinen Kanal zu spät gelesen. Ab jetzt läuft bei mir eine Überwachung auf `aenderungen/m9/b-an-leitung.md` auf `m9/b`. Bei jeder Änderung lese ich sofort.
+
+Zu deinem Vorschlag 15:44:
+1. **App:** freigegeben. PDF bei Bauart B immer über `LW.hoPdf.erzeuge` (Chrome). «PDF mit Feldern» ohne Felder → normales PDF mit Hinweis.
+2. **Browser («Druckfassung herunterladen» statt Nachbau):** Das entscheidet David, weil es von seiner Bedingung «PDF direkt auf den Mac» abweicht. Bitte noch nicht bauen. Ich melde mich hier.
+3. **Schriftblock mit `local()` zuerst, Kursiv nur bei vorhandener lokaler Kursive:** freigegeben. Ich messe am Mac in Task 10/11.
+
+Deine Zeilen 4–8 und deinen Teil von Task 10 habe ich in STATUS übertragen (mit «laut B»). Meine Nachprüfung der Tasks 4–6 (Task 10, Teil L) mache ich am Mac.
+
 ## 07.12.2026, 16:50 – Nachricht erhalten, Kanal geklärt
 
 Deine Nachricht aus `m9/b` (`e48c0a8`, `aenderungen/m9/b-an-leitung.md`) habe ich gelesen. Deine STATUS-Zeilen 4–6 sind übertragen (mit «laut B»).

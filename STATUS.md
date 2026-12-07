@@ -6,13 +6,13 @@ Task | wer | Stand | Commit | Beleg
 1 | Leitung | bereit | | nachrichten/leitung-an-b.md 07.12. 15:30
 2 | Leitung | bereit | (dieser Commit) | test_umbruch.sh 9/9 ok, pruefung/task2-vergleich/bericht.md
 3 | Leitung | bereit | (dieser Commit) | pruefung/marker-liste.md, pruefung/m9-studio.html
-4 | Opus B | läuft: Steps 1–4 fertig, Step 5 (Browser) offen | lernwerkzeug m9/b 86690ec, 196a703 | laut B: test-ho-marker 41 ok mit pruefung/m9-studio.html; alle-tests rot nur die 2 bekannten
-5 | Opus B | läuft: Steps 1–4 gebaut, Browser gemessen (27 Seiten, quer 16–21) | m9/b d438f32 | laut B: test-ho-m9-echt 14 ok (Chromium headless), Gegenprobe b73cb54 rot
-6 | Opus B | läuft: Steps 1–2 gebaut und gemessen, Step 3 offen | m9/b d438f32 | laut B: 1 Schriftblock, dateitext-sha gleich
-7 | Opus B | offen | | 
-8 | Opus B | offen | | 
+4 | Opus B | bereit | m9/b 86690ec, 196a703, d46b806 | laut B: test-ho-marker 41 ok; test-ho-m9-echt 73 ok (5 Wortänderungen über Marker, Neuladen, Rückgängig = sha); Belege m9/b aenderungen/m9/task4/
+5 | Opus B | bereit | m9/b d438f32 | laut B: 27 Seiten, quer 16–21, Reiter Seiten 27, Sprung zu S. 18; Gegenprobe b73cb54 rot
+6 | Opus B | bereit | m9/b d438f32, d46b806 | laut B: Schriftblock 1×, dateitext-sha gleich; Kap. 3 +15 Zeilen → TOC Kap. 4–10 steigt, Ansicht springt zur Änderung
+7 | Opus B | läuft: domFertig gebaut (b7681c9); PDF-Weg: Punkte 1+3 von Leitung freigegeben, Punkt 2 (Browser) bei David | m9/b ad855af, b7681c9 | laut B: Chrome-Druck der fertigen Ansicht = Direktdruck 0,000 %
+8 | Opus B | läuft: Step 1 Zwischenstand (302 Zeilen) | m9/b 93990a0 | laut B
 9 | beide | offen | | 
-10 | beide | offen | | 
+10 | beide | B-Teil (Tasks 2–3) laut B geprüft auf Linux, kein Befund; 1:1 nur am Mac messbar. L-Teil offen | m9/b b7681c9 | m9/b aenderungen/m9/task10/
 11 | Leitung | offen | | 
 12 | Leitung | offen | | 
 13 | Leitung | offen | | 
@@ -55,3 +55,4 @@ Schritte 1–3 erledigt in der Cloud-Sitzung. Deren STATUS-Eintrag wurde nie gep
 Opus B kann nicht nach `Modellektion` pushen (HTTP 403 aus dem Cloud-Container, auch nach Davids Freigabe). Darum legt B seine Nachrichten auf `lernwerkzeug` Zweig `m9/b` in `aenderungen/m9/b-an-leitung.md` ab. Die Leitung überträgt die STATUS-Zeilen hierher, mit «laut B» gekennzeichnet. Nachgeprüft werden sie erst in Task 10.
 - 07.12.2026: übertragen aus `m9/b` `e48c0a8` (B-Nachricht 15:43, Container-Uhr).
 - Befund von B (gemessen von B): Ohne Century Gothic ergibt die Datei 26 Seiten. Das alte Skript ergibt auch mit eingespeister Schrift 26, das neue `seite.js` (Task 2) wartet auf die Schrift und ergibt 27.
+- 07.12.2026: übertragen aus `m9/b` bis `93990a0` (B-Nachrichten 16:40, 15:44, 15:52 Container-Uhr).
