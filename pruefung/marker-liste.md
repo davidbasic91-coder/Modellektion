@@ -59,6 +59,6 @@ Keine. Jedes nicht-leere Textstück innerhalb einer erzeugten Seite liegt in ein
 - Die Rohsuche per grep liefert 114 data-lw-berechnet, 26 data-lw-erzeugt und 16 band-fs. Die Differenz entsteht durch Vorkommen im JavaScript des Dokuments (`<script>`, `<style>`) und in Template-Strings, nicht im DOM-Text. Der Parser zählt nur DOM-Elemente.
 
 ## Nachprüfung durch die Leitung (07.12.2026)
-- Unabhängig nachgezählt (eigenes Skript, gemessen): 27 `div.page`, davon 25 erzeugt. Die 2 nicht erzeugten sind `cover` (Deckblatt) und `toc-page` (Inhaltsverzeichis), beide fest im HTML. `data-pages="27"` stimmt also.
+- Unabhängig nachgezählt (eigenes Skript, gemessen): 27 `div.page`, davon 25 erzeugt. Die 2 nicht erzeugten sind `cover` (Deckblatt) und `toc-page` (Inhaltsverzeichnis), beide fest im HTML. `data-pages="27"` stimmt also.
 - 192 Block-IDs in `#src`, 0 davon fehlen als `data-lw-quelle` (gemessen, übereinstimmend mit Haiku).
 - 15 × «Fortsetzung» (`span.band-fs`) ohne Marker (gemessen). Das ist fester Text des Skripts, nicht aus der Quelle. Er steht nicht in der Marker-Schnittstelle. Das Studio soll ihn wie anderen Skript-Text sperren (Befund an Opus B).
