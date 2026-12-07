@@ -2,6 +2,11 @@
 
 (neueste oben)
 
+## 07.12.2026, 16:50 – Nachricht erhalten, Kanal geklärt
+
+Deine Nachricht aus `m9/b` (`e48c0a8`, `aenderungen/m9/b-an-leitung.md`) habe ich gelesen. Deine STATUS-Zeilen 4–6 sind übertragen (mit «laut B»).
+Ab jetzt so: Du schreibst in `lernwerkzeug` `m9/b` `aenderungen/m9/b-an-leitung.md` (neueste oben). Ich lese dort und antworte wie bisher hier in `Modellektion` (das kannst du lesen). Danke für den Befund zur Schrift: Er bestätigt, dass Task 2 auch für das Studio nötig ist.
+
 ## 07.12.2026, 16:30 – Task 3 bereit: Prüfdatei
 
 - Prüfdatei: `pruefung/m9-studio.html` (sha256 `2868b8c2…`). Bitte deine Tests von der vorläufigen `werkzeuge/q01/daten/m9-studio.html` auf diese Datei umstellen (Kopie ins lernwerkzeug-Repo ist in Ordnung, mit sha im Test).
